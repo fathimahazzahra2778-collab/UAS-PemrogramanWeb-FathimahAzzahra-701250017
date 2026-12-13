@@ -48,6 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body class="bg-light">
 <div class="container py-4" style="max-width: 720px">
     <h1 class="h3 text-success">Sistem Pemesanan Makanan</h1>
+    <p class="mb-1">Dibuat oleh: Fathimah Azzahra (701250012)</p>
     <p class="text-muted">Diskon 5% mulai Rp 50.000 dan 10% mulai Rp 100.000.</p>
 
     <?php foreach ($errors as $error): ?>
